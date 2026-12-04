@@ -6,7 +6,7 @@ permalink: /brasslab/privacy
 
 # Brass Lab Privacy Policy
 
-Effective 2026-11-24
+Effective 2026-12-03
 
 This privacy policy applies to the Brass Lab app for mobile devices (the
 "Application"), made by Bit Decay Games, LLC (the "Service Provider").
@@ -28,8 +28,8 @@ The Service Provider never receives them and has no way to see them.
 ## Camera and photos
 
 The Application asks to use your camera or photo library only when you
-choose to add a photo, such as a target or a receipt. Photos you add are
-copied into the Application's private storage and go nowhere else.
+choose to add a photo, such as a target, a receipt or a firearm. Photos you
+add are copied into the Application's private storage and go nowhere else.
 
 ## Files you share
 
