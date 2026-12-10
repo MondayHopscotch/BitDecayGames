@@ -16,7 +16,7 @@ This privacy policy applies to the Brass Lab app for mobile devices (the
 Brass Lab does not collect, transmit or share any information about you.
 It has no account, no analytics, no advertising and no third-party tracking,
 and it makes no network connections. It connects over Bluetooth only to a
-chronograph you choose to use with it. Everything you enter stays on your
+device you choose to use with it. Everything you enter stays on your
 device unless you choose to send it somewhere yourself.
 
 ## Information stored on your device
@@ -32,23 +32,22 @@ The Application asks to use your camera or photo library only when you
 choose to add a photo, such as a target, a receipt or a firearm. Photos you
 add are copied into the Application's private storage and go nowhere else.
 
-## Bluetooth and chronographs
+## Bluetooth
 
-The Application can connect over Bluetooth to a Garmin Xero chronograph,
-to import the shot sessions it has recorded and, during a Live Chrono
-Session, to receive each shot as it is fired. It can also pair your device
-with the chronograph. The connection runs directly between your device and
-the chronograph; nothing goes over the internet.
+The Application includes experimental features that can connect over
+Bluetooth to a compatible device and pair with it. The connection runs
+directly between your device and the other device; nothing goes over the
+internet.
 
 The Application asks for Android's Nearby devices permission only when you
 use one of these features. On Android 11 and older, Android requires the
 location permission for any Bluetooth scan, so the Application asks for
 that instead. It never reads, uses or stores your location.
 
-Sessions and shots read from the chronograph are stored only on your
-device, like your other records. The Application also keeps the
-chronograph's Bluetooth name and address so it can find it again; Forget
-in Settings → Chronograph removes them.
+Data read from a connected device is stored only on your device, like your
+other records. The Application also keeps that device's Bluetooth name and
+address so it can find it again; you can remove them in the Application's
+settings.
 
 ## Files you share
 
@@ -59,8 +58,7 @@ in Settings → Chronograph removes them.
 - **Sharing a recipe.** Sharing a load as text sends it only to the app you
   pick.
 - **Opening files.** Chronograph files reach the Application only when you
-  open or share one into it, or import a session from a chronograph over
-  Bluetooth (above).
+  open or share one into it, or import one over Bluetooth (above).
 
 ## Android Auto Backup
 
