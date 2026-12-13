@@ -6,7 +6,7 @@ permalink: /brasslab/privacy
 
 # Brass Lab Privacy Policy
 
-Effective 2026-12-09
+Effective 2026-12-12
 
 This privacy policy applies to the Brass Lab app for mobile devices (the
 "Application"), made by Bit Decay Games, LLC (the "Service Provider").
@@ -34,8 +34,8 @@ add are copied into the Application's private storage and go nowhere else.
 
 ## Bluetooth
 
-The Application includes experimental features that can connect over
-Bluetooth to a compatible device and pair with it. The connection runs
+The Application includes features that can connect over Bluetooth to a
+compatible device and pair with it. The connection runs
 directly between your device and the other device; nothing goes over the
 internet.
 
