@@ -6,7 +6,7 @@ permalink: /brasslab/privacy
 
 # Brass Lab Privacy Policy
 
-Effective 2026-12-12
+Effective 2026-12-22
 
 This privacy policy applies to the Brass Lab app for mobile devices (the
 "Application"), made by Bit Decay Games, LLC (the "Service Provider").
@@ -48,6 +48,20 @@ Data read from a connected device is stored only on your device, like your
 other records. The Application also keeps that device's Bluetooth name and
 address so it can find it again; you can remove them in the Application's
 settings.
+
+## Notifications and alarms
+
+The Application can show notifications for a timer you start, such as one
+that tells you when brass is done in the tumbler. It asks for Android's
+notification permission the first time you start one; without it, the timer
+still runs and rings inside the Application. The notifications are made on
+your device by the Application. Nothing is sent over the internet, and no
+push notification service is used.
+
+So that a timer rings on time, the Application sets exact alarms. On Android
+14 and newer you allow these in Android's settings ("Alarms & reminders"),
+and the Application offers to take you there. It also sets its alarms again
+after your device restarts.
 
 ## Files you share
 
