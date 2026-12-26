@@ -6,7 +6,7 @@ permalink: /brasslab/privacy
 
 # Brass Lab Privacy Policy
 
-Effective 2026-12-22
+Effective 2026-12-26
 
 This privacy policy applies to the Brass Lab app for mobile devices (the
 "Application"), made by Bit Decay Games, LLC (the "Service Provider").
@@ -22,9 +22,11 @@ device unless you choose to send it somewhere yourself.
 ## Information stored on your device
 
 The records you keep in the Application (loads, components, costs, batches,
-range sessions, chronograph data, notes) and any photos or chronograph files
-you add are stored only in the Application's private storage on your device.
-The Service Provider never receives them and has no way to see them.
+range sessions, firearms and their parts, chronograph data, notes) and any
+photos or chronograph files you add are stored only in the Application's
+private storage on your device. The Service Provider never receives them and
+has no way to see them. That includes any serial numbers you enter for a
+firearm or one of its parts.
 
 ## Camera and photos
 
@@ -67,8 +69,9 @@ after your device restarts.
 
 - **Backups.** When you export a backup from Settings, the Application
   creates a file and hands it to your device's share or save screen. Where
-  it goes from there is up to you. Backup files are not encrypted, so keep
-  them somewhere you trust.
+  it goes from there is up to you. A backup holds everything you've entered,
+  serial numbers included, and backup files are not encrypted, so keep them
+  somewhere you trust.
 - **Sharing a recipe.** Sharing a load as text sends it only to the app you
   pick.
 - **Opening files.** Chronograph files reach the Application only when you
