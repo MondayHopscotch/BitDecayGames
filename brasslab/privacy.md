@@ -6,7 +6,7 @@ permalink: /brasslab/privacy
 
 # Brass Lab Privacy Policy
 
-Effective 2026-12-26
+Effective 2026-12-29
 
 This privacy policy applies to the Brass Lab app for mobile devices (the
 "Application"), made by Bit Decay Games, LLC (the "Service Provider").
@@ -64,6 +64,12 @@ So that a timer rings on time, the Application sets exact alarms. On Android
 14 and newer you allow these in Android's settings ("Alarms & reminders"),
 and the Application offers to take you there. It also sets its alarms again
 after your device restarts.
+
+With the High alarm style, the Application rings a finished timer itself:
+it plays your device's alarm sound as a foreground service and keeps the
+device awake while it rings, until you stop it or for five minutes. Android
+grants the permissions this needs when the Application is installed. It
+reads and sends nothing.
 
 ## Files you share
 
